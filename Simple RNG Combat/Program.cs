@@ -5,7 +5,7 @@ using System.Diagnostics.Metrics;
 using System.Numerics;
 using System.Security;
 using System.Xml;
-using m; // this is what makes it so the program.cs see the enemy/ player cla
+using m; // this is what makes it so the program.cs see the enemy/ player classes
 internal class Program
 {
     private static void Main(string[] args)
