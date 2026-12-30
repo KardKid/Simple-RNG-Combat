@@ -533,6 +533,10 @@ internal class Program
                         feedback = "Please write a valid enemy!";
                         continue;
                     }
+
+                    damageDEALTbyENEMY = ""; /* Preventing the damage dealt by enemy to be shown when the player attacks an enemy that is dead */
+
+
                     if (input2 == "enemy1" && enemy.health > 0)
                     {
                         player.damage = player.AttackDamage();
